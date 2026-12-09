@@ -1,19 +1,22 @@
 class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
+        int pos=0;
+        int neg=1;
         int n=nums.size();
-        vector<int> ans(n,0);
-        int first=0;
-        int second=1;
-        for(auto num:nums){
-            if(num>0){
-                ans[first]=num;
-                first+=2;
+        vector<int> soln(n);
+        char sign;
+        for(int i=0;i<n;i++){
+            if(nums[i]>0){
+                soln[pos]=nums[i];
+                pos+=2;
             }else{
-                ans[second]=num;
-                second+=2;
+                soln[neg]=nums[i];
+                neg+=2;
             }
         }
-        return ans;
+
+        return soln;
+        
     }
 };

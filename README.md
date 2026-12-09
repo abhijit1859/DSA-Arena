@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0001-two-sum](https://github.com/abhijit1859/DSA-Arena/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/abhijit1859/DSA-Arena/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/abhijit1859/DSA-Arena/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijit1859/DSA-Arena/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/abhijit1859/DSA-Arena/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/abhijit1859/DSA-Arena/tree/main/0031-next-permutation/) | Medium |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/abhijit1859/DSA-Arena/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/abhijit1859/DSA-Arena/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/abhijit1859/DSA-Arena/tree/main/0015-3sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/abhijit1859/DSA-Arena/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijit1859/DSA-Arena/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/abhijit1859/DSA-Arena/tree/master/0027-remove-element) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/abhijit1859/DSA-Arena/tree/main/0015-3sum/) | Medium |
 | [0047-permutations-ii](https://github.com/abhijit1859/DSA-Arena/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/abhijit1859/DSA-Arena/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/abhijit1859/DSA-Arena/tree/main/0169-majority-element/) | Easy |

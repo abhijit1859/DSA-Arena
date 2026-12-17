@@ -7,13 +7,14 @@ public:
         unordered_map<char, int> mp;
         for (int right = 0; right < n; right++) {
             char ch = s[right];
-            if (mp[ch]) {
-                while (left < right && mp[ch] > 0) {
-                    mp[s[left]]--;
-                    left++;
-                }
-            } 
             mp[ch]++;
+            while(mp[ch]>1){
+                mp[s[left]]--;
+                left++;
+            }
+            
+            
+            
             maxLen = max(right - left + 1, maxLen);
         }
         return maxLen;

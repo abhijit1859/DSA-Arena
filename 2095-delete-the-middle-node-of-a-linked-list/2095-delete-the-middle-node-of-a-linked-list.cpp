@@ -13,15 +13,17 @@ public:
     ListNode* deleteMiddle(ListNode* head) {
         if(head->next==nullptr) return nullptr;
         ListNode* slow=head;
-        ListNode* fast=head;
-        ListNode* prev=nullptr;
+        ListNode* fast=head->next->next;
+        
         while(fast&&fast->next){
-            prev=slow;
+             
             slow=slow->next;
             fast=fast->next->next;
         }
-        prev->next=slow->next;
-        slow->next=nullptr;
+        
+        ListNode* temp=slow->next;
+        slow->next=temp->next;
+        delete temp;
         return head;
 
     }

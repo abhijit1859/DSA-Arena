@@ -11,24 +11,18 @@
 class Solution {
 public:
     ListNode* deleteMiddle(ListNode* head) {
-        ListNode* temp=head;
-        int size=0;
-        while(temp!=nullptr){
-            size++;
-            temp=temp->next;
+        if(head->next==nullptr) return nullptr;
+        ListNode* slow=head;
+        ListNode* fast=head;
+        ListNode* prev=nullptr;
+        while(fast&&fast->next){
+            prev=slow;
+            slow=slow->next;
+            fast=fast->next->next;
         }
-        int pos=size/2;
-        cout<<pos<<endl;
-        cout<<size;
-        temp=head;
-        for(int i=0;i<pos-1;i++){
-            temp=temp->next;
-        }
-        ListNode* del=temp->next;
-        temp->next=del->next;
-         
-        delete del;
-
+        prev->next=slow->next;
+        slow->next=nullptr;
         return head;
+
     }
 };

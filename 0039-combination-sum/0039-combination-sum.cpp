@@ -3,24 +3,19 @@ public:
     vector<vector<int>> result;
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
         vector<int> temp;
-        soln(candidates,target,temp,0,0);
+        comb(candidates,target,temp,0);
         return result;
     }
-
-    void soln(vector<int> nums,int target,vector<int> temp,int sum,int index){
-        if(sum>target){
-            return;
-        }
-        if(sum==target){
+    void comb(vector<int>& candidates, int target,vector<int>& temp,int index){
+        if(index>=candidates.size()||target<0) return;
+        if(target==0){
             result.push_back(temp);
             return;
         }
-        for(int i=index;i<nums.size();i++){
-            sum+=nums[i];
-            temp.push_back(nums[i]);
-            soln(nums,target,temp,sum,i);
-            temp.pop_back();
-            sum-=nums[i];
-        }
+        temp.push_back(candidates[index]);
+        comb(candidates,target-candidates[index],temp,index);
+        temp.pop_back();
+        comb(candidates,target,temp,index+1);
     }
+
 };

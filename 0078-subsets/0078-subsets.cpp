@@ -1,18 +1,19 @@
 class Solution {
 public:
-    vector<vector<int>> subsets(vector<int>& nums) {
-        vector<vector<int>> ans;
-        int n=nums.size();
-        for(int num=0;num<(1<<n);num++){
-            vector<int> temp;
-            for(int i=0;i<n;i++){
-                if((num&(1<<i))!=0){
-                    temp.push_back(nums[i]);
-                }
-            }
-            ans.push_back(temp);
+    vector<vector<int>> answer;
+    void soln(vector<int>& nums,int i,vector<int>& sub){
+        if(i>=nums.size()){
+            answer.push_back(sub);
+            return;
         }
-        return ans;
-
+        sub.push_back(nums[i]);
+        soln(nums,i+1,sub);
+        sub.pop_back();
+        soln(nums,i+1,sub);
+    }
+    vector<vector<int>> subsets(vector<int>& nums) {
+        vector<int> temp;
+        soln(nums,0,temp);
+        return answer;
     }
 };

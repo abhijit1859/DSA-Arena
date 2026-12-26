@@ -1,34 +1,43 @@
 class Solution {
 public:
     vector<vector<string>> result;
-    vector<string> path;
-    vector<vector<bool>> dp;
-    vector<vector<string>> partition(string s) {
-        int n=s.size();
-        dp.assign(n,vector<bool>(n,false));
-        for(int L=1;L<=n;L++){
-            for(int i=0;i<n-L+1;i++){
-                int j=i+L-1;
-                if((s[i]==s[j])&&((L<=2)||dp[i+1][j-1])){
-                    dp[i][j]=true;
-                }
-            }
+
+    bool isPalindrome(string& s, int left, int right) {
+        while(left < right) {
+            if(s[left] != s[right])
+                return false;
+
+            left++;
+            right--;
         }
-        solve(s,0);
-        return result;
+        return true;
     }
-    void solve(string& s,int index){
-        if(index==s.length()){
-            result.push_back(path);
+
+    void soln(string& s, int index, vector<string>& temp) {
+        if(index == s.size()) {
+            result.push_back(temp);
             return;
         }
-        for(int i=index;i<s.length();i++){
-            if(dp[index][i]){
-                path.push_back(s.substr(index,i-index+1));
-                solve(s,i+1);
-                path.pop_back();
-            }
+
+        for(int i = index; i < s.size(); i++) {
+
+            if(!isPalindrome(s, index, i))
+                continue;
+
+            // Take current substring
+            temp.push_back(s.substr(index, i-index+1));
+
+            // Explore remaining string
+            soln(s, i+1, temp);
+
+            // Backtrack
+            temp.pop_back();
         }
     }
-    
+
+    vector<vector<string>> partition(string s) {
+        vector<string> temp;
+        soln(s, 0, temp);
+        return result;
+    }
 };

@@ -12,21 +12,26 @@ class Solution {
 public:
     ListNode* mergeKLists(vector<ListNode*>& lists) {
         priority_queue<int,vector<int>,greater<int>> pq;
-        for(ListNode* head:lists){
+        for(auto head:lists){
             while(head!=nullptr){
                 pq.push(head->val);
                 head=head->next;
             }
         }
-
-        ListNode dummy(0);
-        ListNode* tail=&dummy;
+        ListNode* head=nullptr;
+        ListNode* tail=nullptr;
 
         while(!pq.empty()){
-            tail->next=new ListNode(pq.top());
+            ListNode* newNode=new ListNode(pq.top());
             pq.pop();
-            tail=tail->next;
+            if(head==nullptr){
+                head=newNode;
+                tail=newNode;
+            }else{
+                tail->next=newNode;
+                tail=newNode;
+            }
         }
-        return dummy.next;
+        return head;
     }
 };

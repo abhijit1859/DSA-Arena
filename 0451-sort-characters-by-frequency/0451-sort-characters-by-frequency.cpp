@@ -1,25 +1,25 @@
 class Solution {
 public:
     string frequencySort(string s) {
-        unordered_map<char,int> freq;
-        for(char x:s){
-            freq[x]++;
+        int n = s.size();
+        unordered_map<char, int> mp;
+        for (char c : s) {
+            mp[c]++;
         }
-        priority_queue<pair<int,char>> pq;
+        vector<vector<char>> bucket(n + 1);
 
-        for(auto it:freq){
-            pq.push({it.second,it.first});
+        for (auto [ch, freq] : mp) {
+            bucket[freq].push_back(ch);
         }
 
-        string ans="";
+        string ans = "";
 
-        while(!pq.empty()){
-            auto [frequency,charac]=pq.top();
-            pq.pop();
-            ans+=string(frequency,charac);
-
+        for (int i = n; i >= 1; i--) {
+            for (char ch : bucket[i]) {
+                ans.append(i, ch);
+            }
         }
+
         return ans;
-
     }
 };

@@ -10,26 +10,35 @@
  */
 class Solution {
 public:
+    struct Compare{
+        bool operator()(ListNode* a, ListNode* b) {
+            return a->val > b->val;
+        }
+    };
     ListNode* mergeKLists(vector<ListNode*>& lists) {
-        priority_queue<int,vector<int>,greater<int>> pq;
+        priority_queue<ListNode*, vector<ListNode*>, Compare> pq;
+
         for(auto head:lists){
-            while(head!=nullptr){
-                pq.push(head->val);
-                head=head->next;
+            if(head!=nullptr){
+                pq.push(head);
+               
             }
         }
         ListNode* head=nullptr;
         ListNode* tail=nullptr;
 
         while(!pq.empty()){
-            ListNode* newNode=new ListNode(pq.top());
+            ListNode* node=pq.top();
             pq.pop();
+            
+            if(node->next!=nullptr){
+                pq.push(node->next);
+            }
             if(head==nullptr){
-                head=newNode;
-                tail=newNode;
+                head=tail=node;
             }else{
-                tail->next=newNode;
-                tail=newNode;
+                tail->next=node;
+                tail=node;
             }
         }
         return head;

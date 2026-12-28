@@ -1,34 +1,38 @@
 class Solution {
 public:
     int leastInterval(vector<char>& tasks, int n) {
+        unordered_map<char, int> freq;
         priority_queue<int> pq;
-        unordered_map<char,int> freq;
-        for(char c:tasks){
-            freq[c]++;
-        }
-        for(auto &it:freq){
-            pq.push(it.second);
+        for (char task : tasks) {
+            freq[task]++;
         }
 
-        queue<pair<int,int>> cooldown;
-        
-        int time=0;
-        while(!pq.empty()||!cooldown.empty()){
-            if(!cooldown.empty()&&cooldown.front().second<=time){
-                pq.push(cooldown.front().first);
-                cooldown.pop();
+        for (auto [task, count] : freq) {
+            pq.push(count);
+        }
+        //{remainingfreq,availabTime}
+        queue<pair<int, int>> q;
+        int time = 0;
+        while (!pq.empty() || !q.empty()) {
+            time++;
+            // release jiska cooldown is down
+            while (!q.empty() && q.front().second <= time) {
+                pq.push(q.front().first);
+                q.pop();
             }
 
-            if(!pq.empty()){
-                int remaining=pq.top();
+            // execute highest freq task
+            if (!pq.empty()) {
+                int count = pq.top();
                 pq.pop();
-                remaining--;
-                if(remaining>0){
-                    cooldown.push({remaining,time+n+1});
+                count--;
+
+                if (count > 0) {
+                    q.push({count, time + n + 1});
                 }
             }
-            time++;
         }
+
         return time;
     }
 };

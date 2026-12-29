@@ -1,16 +1,19 @@
 class Solution {
 public:
     vector<int> maxSlidingWindow(vector<int>& nums, int k) {
-        priority_queue<pair<int, int>> pq;
+        deque<int> dq;
         vector<int> ans;
         int left = 0;
         for (int right = 0; right < nums.size(); right++) {
-            pq.push({nums[right],right});
+            while(!dq.empty()&&dq.front()<left){
+                dq.pop_front();
+            }
+            while(!dq.empty()&&nums[dq.back()]<=nums[right]){
+                dq.pop_back();
+            }
+            dq.push_back(right);
             if(right-left+1==k){
-                while(!pq.empty()&&pq.top().second<left){
-                    pq.pop();
-                }
-                ans.push_back(pq.top().first);
+                ans.push_back(nums[dq.front()]);
                 left++;
             }
         }

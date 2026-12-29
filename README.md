@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/abhijit1859/DSA-Arena/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/abhijit1859/DSA-Arena/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2706-buy-two-chocolates](https://github.com/abhijit1859/DSA-Arena/tree/main/2706-buy-two-chocolates/) | Easy |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/abhijit1859/DSA-Arena/tree/main/3209-number-of-subarrays-with-and-value-of-k/) | Hard |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/abhijit1859/DSA-Arena/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/abhijit1859/DSA-Arena/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/abhijit1859/DSA-Arena/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/abhijit1859/DSA-Arena/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/abhijit1859/DSA-Arena/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/abhijit1859/DSA-Arena/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/abhijit1859/DSA-Arena/tree/main/3209-number-of-subarrays-with-and-value-of-k/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0800-letter-case-permutation](https://github.com/abhijit1859/DSA-Arena/tree/master/0800-letter-case-permutation) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/abhijit1859/DSA-Arena/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/abhijit1859/DSA-Arena/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/abhijit1859/DSA-Arena/tree/main/3209-number-of-subarrays-with-and-value-of-k/) | Hard |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/abhijit1859/DSA-Arena/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -852,6 +855,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0493-reverse-pairs](https://github.com/abhijit1859/DSA-Arena/tree/main/0493-reverse-pairs/) | Hard |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/abhijit1859/DSA-Arena/tree/main/3209-number-of-subarrays-with-and-value-of-k/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/abhijit1859/DSA-Arena/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/abhijit1859/DSA-Arena/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/abhijit1859/DSA-Arena/tree/main/0139-word-break/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/abhijit1859/DSA-Arena/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/abhijit1859/DSA-Arena/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/abhijit1859/DSA-Arena/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/abhijit1859/DSA-Arena/tree/main/0169-majority-element/) | Easy |
@@ -729,6 +730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/abhijit1859/DSA-Arena/tree/main/0085-maximal-rectangle/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/abhijit1859/DSA-Arena/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/abhijit1859/DSA-Arena/tree/main/0139-word-break/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/abhijit1859/DSA-Arena/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0174-dungeon-game](https://github.com/abhijit1859/DSA-Arena/tree/main/0174-dungeon-game/) | Hard |
 | [0198-house-robber](https://github.com/abhijit1859/DSA-Arena/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/abhijit1859/DSA-Arena/tree/main/0213-house-robber-ii/) | Medium |

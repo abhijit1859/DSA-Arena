@@ -19,7 +19,6 @@ public:
 
         return left?left:right;
 
-
-
+        
     }
 };
